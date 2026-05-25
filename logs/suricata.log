@@ -1,0 +1,37 @@
+[4509 - Suricata-Main] 2026-04-08 14:27:59 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in USER mode
+[4509 - Suricata-Main] 2026-04-08 14:27:59 Info: cpu: CPUs/cores online: 12
+[4509 - Suricata-Main] 2026-04-08 14:27:59 Info: suricata: Setting engine mode to IDS mode by default
+[4509 - Suricata-Main] 2026-04-08 14:27:59 Info: exception-policy: master exception-policy set to: auto
+[4509 - Suricata-Main] 2026-04-08 14:27:59 Info: logopenfile: fast output device (regular) initialized: fast.log
+[4509 - Suricata-Main] 2026-04-08 14:27:59 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[4509 - Suricata-Main] 2026-04-08 14:27:59 Info: logopenfile: stats output device (regular) initialized: stats.log
+[4509 - Suricata-Main] 2026-04-08 14:28:05 Info: detect: 1 rule files processed. 49442 rules successfully loaded, 0 rules failed, 0
+[4509 - Suricata-Main] 2026-04-08 14:28:05 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[4509 - Suricata-Main] 2026-04-08 14:28:05 Info: detect: 49447 signatures processed. 1275 are IP-only rules, 4481 are inspecting packet payload, 43459 inspect application layer, 108 are decoder event only
+[4509 - Suricata-Main] 2026-04-08 14:28:15 Info: unix-manager: unix socket '/var/run/suricata-command.socket'
+[4518 - RX#01] 2026-04-08 14:28:15 Info: pcap: Starting file run for /home/subash/soc-lab/pcaps/sample.pcap
+[4518 - RX#01] 2026-04-08 14:28:15 Info: pcap: pcap file /home/subash/soc-lab/pcaps/sample.pcap end of file reached (pcap err code 0)
+[4509 - Suricata-Main] 2026-04-08 14:28:15 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
+[4509 - Suricata-Main] 2026-04-08 14:28:15 Notice: suricata: Signal Received.  Stopping engine.
+[4509 - Suricata-Main] 2026-04-08 14:28:15 Info: suricata: time elapsed 18446744949882880.000s
+[4518 - RX#01] 2026-04-08 14:28:15 Notice: pcap: read 1 file, 100 packets, 9136 bytes
+[4509 - Suricata-Main] 2026-04-08 14:28:15 Info: counters: Alerts: 16
+[4563 - Suricata-Main] 2026-04-08 14:28:54 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in SYSTEM mode
+[4563 - Suricata-Main] 2026-04-08 14:28:54 Info: cpu: CPUs/cores online: 12
+[4563 - Suricata-Main] 2026-04-08 14:28:54 Info: suricata: Setting engine mode to IDS mode by default
+[4563 - Suricata-Main] 2026-04-08 14:28:54 Info: exception-policy: master exception-policy set to: auto
+[4563 - Suricata-Main] 2026-04-08 14:28:54 Info: ioctl: eth0: MTU 1500
+[4563 - Suricata-Main] 2026-04-08 14:28:54 Info: logopenfile: fast output device (regular) initialized: fast.log
+[4563 - Suricata-Main] 2026-04-08 14:28:54 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[4563 - Suricata-Main] 2026-04-08 14:28:54 Info: logopenfile: stats output device (regular) initialized: stats.log
+[4563 - Suricata-Main] 2026-04-08 14:29:01 Info: detect: 1 rule files processed. 49442 rules successfully loaded, 0 rules failed, 0
+[4563 - Suricata-Main] 2026-04-08 14:29:01 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[4563 - Suricata-Main] 2026-04-08 14:29:01 Info: detect: 49447 signatures processed. 1275 are IP-only rules, 4481 are inspecting packet payload, 43459 inspect application layer, 108 are decoder event only
+[4563 - Suricata-Main] 2026-04-08 14:29:13 Error: af-packet: fanout not supported by kernel: Kernel too old or cluster-id 99 already in use.
+[4563 - Suricata-Main] 2026-04-08 14:29:13 Info: runmodes: eth0: creating 1 thread
+[4563 - Suricata-Main] 2026-04-08 14:29:13 Info: unix-manager: unix socket '/var/run/suricata-command.socket'
+[4563 - Suricata-Main] 2026-04-08 14:29:13 Notice: threads: Threads created -> W: 1 FM: 1 FR: 1   Engine started.
+[4563 - Suricata-Main] 2026-04-08 14:31:02 Notice: suricata: Signal Received.  Stopping engine.
+[4563 - Suricata-Main] 2026-04-08 14:31:02 Info: suricata: time elapsed 108.648s
+[4563 - Suricata-Main] 2026-04-08 14:31:03 Info: counters: Alerts: 0
+[4563 - Suricata-Main] 2026-04-08 14:31:03 Notice: device: eth0: packets: 36, drops: 0 (0.00%), invalid chksum: 0

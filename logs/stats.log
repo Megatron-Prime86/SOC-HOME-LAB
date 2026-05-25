@@ -1,0 +1,573 @@
+------------------------------------------------------------------------------------
+Date: 4/8/2026 -- 14:28:15 (uptime: 0d, 00h 00m 16s)
+------------------------------------------------------------------------------------
+Counter                                       | TM Name                   | Value
+------------------------------------------------------------------------------------
+decoder.pkts                                  | Total                     | 100
+decoder.bytes                                 | Total                     | 9136
+decoder.ipv4                                  | Total                     | 52
+decoder.ethernet                              | Total                     | 100
+decoder.arp                                   | Total                     | 48
+decoder.udp                                   | Total                     | 52
+decoder.avg_pkt_size                          | Total                     | 91
+decoder.max_pkt_size                          | Total                     | 212
+flow.total                                    | Total                     | 21
+flow.udp                                      | Total                     | 21
+flow.wrk.spare_sync_avg                       | Total                     | 100
+flow.wrk.spare_sync                           | Total                     | 10
+detect.alert                                  | Total                     | 16
+app_layer.flow.ntp                            | Total                     | 16
+app_layer.tx.ntp                              | Total                     | 16
+app_layer.flow.failed_udp                     | Total                     | 5
+flow.end.state.new                            | Total                     | 5
+flow.end.state.established                    | Total                     | 16
+flow.mgr.rows_per_sec                         | Total                     | 6553
+flow.spare                                    | Total                     | 9300
+flow.mgr.rows_maxlen                          | Total                     | 1
+flow.mgr.flows_checked                        | Total                     | 1
+flow.mgr.flows_notimeout                      | Total                     | 1
+memcap_pressure                               | Total                     | 10
+memcap_pressure_max                           | Total                     | 10
+flow.recycler.recycled                        | Total                     | 21
+flow.recycler.queue_max                       | Total                     | 21
+tcp.memuse                                    | Total                     | 7274496
+tcp.reassembly_memuse                         | Total                     | 1376256
+flow.memuse                                   | Total                     | 7154304
+------------------------------------------------------------------------------------
+Date: 4/8/2026 -- 14:29:21 (uptime: 0d, 00h 00m 27s)
+------------------------------------------------------------------------------------
+Counter                                       | TM Name                   | Value
+------------------------------------------------------------------------------------
+capture.kernel_packets                        | Total                     | 3
+capture.afpacket.polls                        | Total                     | 48
+capture.afpacket.poll_timeout                 | Total                     | 45
+capture.afpacket.poll_data                    | Total                     | 3
+decoder.pkts                                  | Total                     | 3
+decoder.bytes                                 | Total                     | 270
+decoder.ipv4                                  | Total                     | 3
+decoder.ethernet                              | Total                     | 3
+decoder.udp                                   | Total                     | 3
+decoder.avg_pkt_size                          | Total                     | 90
+decoder.max_pkt_size                          | Total                     | 90
+flow.total                                    | Total                     | 2
+flow.active                                   | Total                     | 2
+flow.udp                                      | Total                     | 2
+flow.wrk.spare_sync_avg                       | Total                     | 100
+flow.wrk.spare_sync                           | Total                     | 1
+app_layer.flow.ntp                            | Total                     | 2
+app_layer.tx.ntp                              | Total                     | 2
+flow.mgr.rows_per_sec                         | Total                     | 6553
+flow.spare                                    | Total                     | 10000
+memcap_pressure                               | Total                     | 5
+memcap_pressure_max                           | Total                     | 5
+tcp.memuse                                    | Total                     | 606208
+tcp.reassembly_memuse                         | Total                     | 114688
+flow.memuse                                   | Total                     | 7234304
+------------------------------------------------------------------------------------
+Date: 4/8/2026 -- 14:29:29 (uptime: 0d, 00h 00m 35s)
+------------------------------------------------------------------------------------
+Counter                                       | TM Name                   | Value
+------------------------------------------------------------------------------------
+capture.kernel_packets                        | Total                     | 10
+capture.afpacket.polls                        | Total                     | 162
+capture.afpacket.poll_timeout                 | Total                     | 152
+capture.afpacket.poll_data                    | Total                     | 10
+decoder.pkts                                  | Total                     | 11
+decoder.bytes                                 | Total                     | 1164
+decoder.ipv4                                  | Total                     | 7
+decoder.ethernet                              | Total                     | 11
+decoder.arp                                   | Total                     | 4
+decoder.udp                                   | Total                     | 7
+decoder.avg_pkt_size                          | Total                     | 105
+decoder.max_pkt_size                          | Total                     | 212
+flow.total                                    | Total                     | 3
+flow.active                                   | Total                     | 3
+flow.udp                                      | Total                     | 3
+flow.wrk.spare_sync_avg                       | Total                     | 100
+flow.wrk.spare_sync                           | Total                     | 1
+app_layer.flow.ntp                            | Total                     | 2
+app_layer.tx.ntp                              | Total                     | 2
+app_layer.flow.failed_udp                     | Total                     | 1
+flow.mgr.full_hash_pass                       | Total                     | 1
+flow.mgr.rows_per_sec                         | Total                     | 6553
+flow.spare                                    | Total                     | 9900
+flow.mgr.rows_maxlen                          | Total                     | 1
+flow.mgr.flows_checked                        | Total                     | 1
+flow.mgr.flows_notimeout                      | Total                     | 1
+memcap_pressure                               | Total                     | 5
+memcap_pressure_max                           | Total                     | 5
+tcp.memuse                                    | Total                     | 606208
+tcp.reassembly_memuse                         | Total                     | 114688
+flow.memuse                                   | Total                     | 7234304
+------------------------------------------------------------------------------------
+Date: 4/8/2026 -- 14:29:37 (uptime: 0d, 00h 00m 43s)
+------------------------------------------------------------------------------------
+Counter                                       | TM Name                   | Value
+------------------------------------------------------------------------------------
+capture.kernel_packets                        | Total                     | 12
+capture.afpacket.polls                        | Total                     | 250
+capture.afpacket.poll_timeout                 | Total                     | 239
+capture.afpacket.poll_data                    | Total                     | 11
+decoder.pkts                                  | Total                     | 12
+decoder.bytes                                 | Total                     | 1376
+decoder.ipv4                                  | Total                     | 8
+decoder.ethernet                              | Total                     | 12
+decoder.arp                                   | Total                     | 4
+decoder.udp                                   | Total                     | 8
+decoder.avg_pkt_size                          | Total                     | 114
+decoder.max_pkt_size                          | Total                     | 212
+flow.total                                    | Total                     | 3
+flow.active                                   | Total                     | 3
+flow.udp                                      | Total                     | 3
+flow.wrk.spare_sync_avg                       | Total                     | 100
+flow.wrk.spare_sync                           | Total                     | 1
+app_layer.flow.ntp                            | Total                     | 2
+app_layer.tx.ntp                              | Total                     | 2
+app_layer.flow.failed_udp                     | Total                     | 1
+flow.mgr.full_hash_pass                       | Total                     | 1
+flow.mgr.rows_per_sec                         | Total                     | 6553
+flow.spare                                    | Total                     | 9900
+flow.mgr.rows_maxlen                          | Total                     | 1
+flow.mgr.flows_checked                        | Total                     | 3
+flow.mgr.flows_notimeout                      | Total                     | 3
+memcap_pressure                               | Total                     | 5
+memcap_pressure_max                           | Total                     | 5
+tcp.memuse                                    | Total                     | 606208
+tcp.reassembly_memuse                         | Total                     | 114688
+flow.memuse                                   | Total                     | 7234304
+------------------------------------------------------------------------------------
+Date: 4/8/2026 -- 14:29:45 (uptime: 0d, 00h 00m 51s)
+------------------------------------------------------------------------------------
+Counter                                       | TM Name                   | Value
+------------------------------------------------------------------------------------
+capture.kernel_packets                        | Total                     | 12
+capture.afpacket.polls                        | Total                     | 338
+capture.afpacket.poll_timeout                 | Total                     | 327
+capture.afpacket.poll_data                    | Total                     | 11
+decoder.pkts                                  | Total                     | 12
+decoder.bytes                                 | Total                     | 1376
+decoder.ipv4                                  | Total                     | 8
+decoder.ethernet                              | Total                     | 12
+decoder.arp                                   | Total                     | 4
+decoder.udp                                   | Total                     | 8
+decoder.avg_pkt_size                          | Total                     | 114
+decoder.max_pkt_size                          | Total                     | 212
+flow.total                                    | Total                     | 3
+flow.active                                   | Total                     | 3
+flow.udp                                      | Total                     | 3
+flow.wrk.spare_sync_avg                       | Total                     | 100
+flow.wrk.spare_sync                           | Total                     | 1
+app_layer.flow.ntp                            | Total                     | 2
+app_layer.tx.ntp                              | Total                     | 2
+app_layer.flow.failed_udp                     | Total                     | 1
+flow.mgr.full_hash_pass                       | Total                     | 2
+flow.mgr.rows_per_sec                         | Total                     | 6553
+flow.spare                                    | Total                     | 9900
+flow.mgr.rows_maxlen                          | Total                     | 1
+flow.mgr.flows_checked                        | Total                     | 3
+flow.mgr.flows_notimeout                      | Total                     | 3
+memcap_pressure                               | Total                     | 5
+memcap_pressure_max                           | Total                     | 5
+tcp.memuse                                    | Total                     | 606208
+tcp.reassembly_memuse                         | Total                     | 114688
+flow.memuse                                   | Total                     | 7234304
+------------------------------------------------------------------------------------
+Date: 4/8/2026 -- 14:29:53 (uptime: 0d, 00h 00m 59s)
+------------------------------------------------------------------------------------
+Counter                                       | TM Name                   | Value
+------------------------------------------------------------------------------------
+capture.kernel_packets                        | Total                     | 15
+capture.afpacket.polls                        | Total                     | 374
+capture.afpacket.poll_timeout                 | Total                     | 360
+capture.afpacket.poll_data                    | Total                     | 14
+decoder.pkts                                  | Total                     | 15
+decoder.bytes                                 | Total                     | 1646
+decoder.ipv4                                  | Total                     | 11
+decoder.ethernet                              | Total                     | 15
+decoder.arp                                   | Total                     | 4
+decoder.udp                                   | Total                     | 11
+decoder.avg_pkt_size                          | Total                     | 109
+decoder.max_pkt_size                          | Total                     | 212
+flow.total                                    | Total                     | 5
+flow.active                                   | Total                     | 5
+flow.udp                                      | Total                     | 5
+flow.wrk.spare_sync_avg                       | Total                     | 100
+flow.wrk.spare_sync                           | Total                     | 1
+app_layer.flow.ntp                            | Total                     | 4
+app_layer.tx.ntp                              | Total                     | 4
+app_layer.flow.failed_udp                     | Total                     | 1
+flow.mgr.full_hash_pass                       | Total                     | 3
+flow.mgr.rows_per_sec                         | Total                     | 6553
+flow.spare                                    | Total                     | 9900
+flow.mgr.rows_maxlen                          | Total                     | 1
+flow.mgr.flows_checked                        | Total                     | 3
+flow.mgr.flows_notimeout                      | Total                     | 3
+memcap_pressure                               | Total                     | 5
+memcap_pressure_max                           | Total                     | 5
+tcp.memuse                                    | Total                     | 606208
+tcp.reassembly_memuse                         | Total                     | 114688
+flow.memuse                                   | Total                     | 7234304
+------------------------------------------------------------------------------------
+Date: 4/8/2026 -- 14:30:01 (uptime: 0d, 00h 01m 07s)
+------------------------------------------------------------------------------------
+Counter                                       | TM Name                   | Value
+------------------------------------------------------------------------------------
+capture.kernel_packets                        | Total                     | 20
+capture.afpacket.polls                        | Total                     | 508
+capture.afpacket.poll_timeout                 | Total                     | 490
+capture.afpacket.poll_data                    | Total                     | 18
+decoder.pkts                                  | Total                     | 20
+decoder.bytes                                 | Total                     | 1904
+decoder.ipv4                                  | Total                     | 12
+decoder.ethernet                              | Total                     | 20
+decoder.arp                                   | Total                     | 8
+decoder.udp                                   | Total                     | 12
+decoder.avg_pkt_size                          | Total                     | 95
+decoder.max_pkt_size                          | Total                     | 212
+flow.total                                    | Total                     | 5
+flow.active                                   | Total                     | 5
+flow.udp                                      | Total                     | 5
+flow.wrk.spare_sync_avg                       | Total                     | 100
+flow.wrk.spare_sync                           | Total                     | 1
+app_layer.flow.ntp                            | Total                     | 4
+app_layer.tx.ntp                              | Total                     | 4
+app_layer.flow.failed_udp                     | Total                     | 1
+flow.mgr.full_hash_pass                       | Total                     | 4
+flow.mgr.rows_per_sec                         | Total                     | 6553
+flow.spare                                    | Total                     | 9900
+flow.mgr.rows_maxlen                          | Total                     | 1
+flow.mgr.flows_checked                        | Total                     | 5
+flow.mgr.flows_notimeout                      | Total                     | 5
+memcap_pressure                               | Total                     | 5
+memcap_pressure_max                           | Total                     | 5
+tcp.memuse                                    | Total                     | 606208
+tcp.reassembly_memuse                         | Total                     | 114688
+flow.memuse                                   | Total                     | 7234304
+------------------------------------------------------------------------------------
+Date: 4/8/2026 -- 14:30:09 (uptime: 0d, 00h 01m 15s)
+------------------------------------------------------------------------------------
+Counter                                       | TM Name                   | Value
+------------------------------------------------------------------------------------
+capture.kernel_packets                        | Total                     | 20
+capture.afpacket.polls                        | Total                     | 591
+capture.afpacket.poll_timeout                 | Total                     | 573
+capture.afpacket.poll_data                    | Total                     | 18
+decoder.pkts                                  | Total                     | 20
+decoder.bytes                                 | Total                     | 1904
+decoder.ipv4                                  | Total                     | 12
+decoder.ethernet                              | Total                     | 20
+decoder.arp                                   | Total                     | 8
+decoder.udp                                   | Total                     | 12
+decoder.avg_pkt_size                          | Total                     | 95
+decoder.max_pkt_size                          | Total                     | 212
+flow.total                                    | Total                     | 5
+flow.active                                   | Total                     | 4
+flow.udp                                      | Total                     | 5
+flow.wrk.spare_sync_avg                       | Total                     | 100
+flow.wrk.spare_sync                           | Total                     | 1
+app_layer.flow.ntp                            | Total                     | 4
+app_layer.tx.ntp                              | Total                     | 4
+app_layer.flow.failed_udp                     | Total                     | 1
+flow.end.state.new                            | Total                     | 1
+flow.mgr.full_hash_pass                       | Total                     | 5
+flow.mgr.rows_per_sec                         | Total                     | 6553
+flow.spare                                    | Total                     | 9901
+flow.mgr.rows_maxlen                          | Total                     | 1
+flow.mgr.flows_checked                        | Total                     | 6
+flow.mgr.flows_notimeout                      | Total                     | 5
+flow.mgr.flows_timeout                        | Total                     | 1
+flow.mgr.flows_evicted                        | Total                     | 1
+memcap_pressure                               | Total                     | 5
+memcap_pressure_max                           | Total                     | 5
+flow.recycler.recycled                        | Total                     | 1
+flow.recycler.queue_max                       | Total                     | 1
+tcp.memuse                                    | Total                     | 606208
+tcp.reassembly_memuse                         | Total                     | 114688
+flow.memuse                                   | Total                     | 7234304
+------------------------------------------------------------------------------------
+Date: 4/8/2026 -- 14:30:17 (uptime: 0d, 00h 01m 23s)
+------------------------------------------------------------------------------------
+Counter                                       | TM Name                   | Value
+------------------------------------------------------------------------------------
+capture.kernel_packets                        | Total                     | 20
+capture.afpacket.polls                        | Total                     | 647
+capture.afpacket.poll_timeout                 | Total                     | 629
+capture.afpacket.poll_data                    | Total                     | 18
+decoder.pkts                                  | Total                     | 20
+decoder.bytes                                 | Total                     | 1904
+decoder.ipv4                                  | Total                     | 12
+decoder.ethernet                              | Total                     | 20
+decoder.arp                                   | Total                     | 8
+decoder.udp                                   | Total                     | 12
+decoder.avg_pkt_size                          | Total                     | 95
+decoder.max_pkt_size                          | Total                     | 212
+flow.total                                    | Total                     | 5
+flow.active                                   | Total                     | 4
+flow.udp                                      | Total                     | 5
+flow.wrk.spare_sync_avg                       | Total                     | 100
+flow.wrk.spare_sync                           | Total                     | 1
+app_layer.flow.ntp                            | Total                     | 4
+app_layer.tx.ntp                              | Total                     | 4
+app_layer.flow.failed_udp                     | Total                     | 1
+flow.end.state.new                            | Total                     | 1
+flow.mgr.full_hash_pass                       | Total                     | 5
+flow.mgr.rows_per_sec                         | Total                     | 6553
+flow.spare                                    | Total                     | 9901
+flow.mgr.rows_maxlen                          | Total                     | 1
+flow.mgr.flows_checked                        | Total                     | 6
+flow.mgr.flows_notimeout                      | Total                     | 5
+flow.mgr.flows_timeout                        | Total                     | 1
+flow.mgr.flows_evicted                        | Total                     | 1
+memcap_pressure                               | Total                     | 5
+memcap_pressure_max                           | Total                     | 5
+flow.recycler.recycled                        | Total                     | 1
+flow.recycler.queue_max                       | Total                     | 1
+tcp.memuse                                    | Total                     | 606208
+tcp.reassembly_memuse                         | Total                     | 114688
+flow.memuse                                   | Total                     | 7234304
+------------------------------------------------------------------------------------
+Date: 4/8/2026 -- 14:30:25 (uptime: 0d, 00h 01m 31s)
+------------------------------------------------------------------------------------
+Counter                                       | TM Name                   | Value
+------------------------------------------------------------------------------------
+capture.kernel_packets                        | Total                     | 28
+capture.afpacket.polls                        | Total                     | 763
+capture.afpacket.poll_timeout                 | Total                     | 737
+capture.afpacket.poll_data                    | Total                     | 26
+decoder.pkts                                  | Total                     | 28
+decoder.bytes                                 | Total                     | 2432
+decoder.ipv4                                  | Total                     | 16
+decoder.ethernet                              | Total                     | 28
+decoder.arp                                   | Total                     | 12
+decoder.udp                                   | Total                     | 16
+decoder.avg_pkt_size                          | Total                     | 86
+decoder.max_pkt_size                          | Total                     | 212
+flow.total                                    | Total                     | 7
+flow.active                                   | Total                     | 6
+flow.udp                                      | Total                     | 7
+flow.wrk.spare_sync_avg                       | Total                     | 100
+flow.wrk.spare_sync                           | Total                     | 1
+app_layer.flow.ntp                            | Total                     | 6
+app_layer.tx.ntp                              | Total                     | 6
+app_layer.flow.failed_udp                     | Total                     | 1
+flow.end.state.new                            | Total                     | 1
+flow.mgr.full_hash_pass                       | Total                     | 6
+flow.mgr.rows_per_sec                         | Total                     | 6553
+flow.spare                                    | Total                     | 9901
+flow.mgr.rows_maxlen                          | Total                     | 1
+flow.mgr.flows_checked                        | Total                     | 7
+flow.mgr.flows_notimeout                      | Total                     | 6
+flow.mgr.flows_timeout                        | Total                     | 1
+flow.mgr.flows_evicted                        | Total                     | 1
+memcap_pressure                               | Total                     | 5
+memcap_pressure_max                           | Total                     | 5
+flow.recycler.recycled                        | Total                     | 1
+flow.recycler.queue_max                       | Total                     | 1
+tcp.memuse                                    | Total                     | 606208
+tcp.reassembly_memuse                         | Total                     | 114688
+flow.memuse                                   | Total                     | 7234304
+------------------------------------------------------------------------------------
+Date: 4/8/2026 -- 14:30:33 (uptime: 0d, 00h 01m 39s)
+------------------------------------------------------------------------------------
+Counter                                       | TM Name                   | Value
+------------------------------------------------------------------------------------
+capture.kernel_packets                        | Total                     | 28
+capture.afpacket.polls                        | Total                     | 846
+capture.afpacket.poll_timeout                 | Total                     | 820
+capture.afpacket.poll_data                    | Total                     | 26
+decoder.pkts                                  | Total                     | 28
+decoder.bytes                                 | Total                     | 2432
+decoder.ipv4                                  | Total                     | 16
+decoder.ethernet                              | Total                     | 28
+decoder.arp                                   | Total                     | 12
+decoder.udp                                   | Total                     | 16
+decoder.avg_pkt_size                          | Total                     | 86
+decoder.max_pkt_size                          | Total                     | 212
+flow.total                                    | Total                     | 7
+flow.active                                   | Total                     | 6
+flow.udp                                      | Total                     | 7
+flow.wrk.spare_sync_avg                       | Total                     | 100
+flow.wrk.spare_sync                           | Total                     | 1
+app_layer.flow.ntp                            | Total                     | 6
+app_layer.tx.ntp                              | Total                     | 6
+app_layer.flow.failed_udp                     | Total                     | 1
+flow.end.state.new                            | Total                     | 1
+flow.mgr.full_hash_pass                       | Total                     | 7
+flow.mgr.rows_per_sec                         | Total                     | 6553
+flow.spare                                    | Total                     | 9901
+flow.mgr.rows_maxlen                          | Total                     | 1
+flow.mgr.flows_checked                        | Total                     | 8
+flow.mgr.flows_notimeout                      | Total                     | 7
+flow.mgr.flows_timeout                        | Total                     | 1
+flow.mgr.flows_evicted                        | Total                     | 1
+memcap_pressure                               | Total                     | 5
+memcap_pressure_max                           | Total                     | 5
+flow.recycler.recycled                        | Total                     | 1
+flow.recycler.queue_max                       | Total                     | 1
+tcp.memuse                                    | Total                     | 606208
+tcp.reassembly_memuse                         | Total                     | 114688
+flow.memuse                                   | Total                     | 7234304
+------------------------------------------------------------------------------------
+Date: 4/8/2026 -- 14:30:41 (uptime: 0d, 00h 01m 47s)
+------------------------------------------------------------------------------------
+Counter                                       | TM Name                   | Value
+------------------------------------------------------------------------------------
+capture.kernel_packets                        | Total                     | 28
+capture.afpacket.polls                        | Total                     | 902
+capture.afpacket.poll_timeout                 | Total                     | 876
+capture.afpacket.poll_data                    | Total                     | 26
+decoder.pkts                                  | Total                     | 28
+decoder.bytes                                 | Total                     | 2432
+decoder.ipv4                                  | Total                     | 16
+decoder.ethernet                              | Total                     | 28
+decoder.arp                                   | Total                     | 12
+decoder.udp                                   | Total                     | 16
+decoder.avg_pkt_size                          | Total                     | 86
+decoder.max_pkt_size                          | Total                     | 212
+flow.total                                    | Total                     | 7
+flow.active                                   | Total                     | 6
+flow.udp                                      | Total                     | 7
+flow.wrk.spare_sync_avg                       | Total                     | 100
+flow.wrk.spare_sync                           | Total                     | 1
+app_layer.flow.ntp                            | Total                     | 6
+app_layer.tx.ntp                              | Total                     | 6
+app_layer.flow.failed_udp                     | Total                     | 1
+flow.end.state.new                            | Total                     | 1
+flow.mgr.full_hash_pass                       | Total                     | 7
+flow.mgr.rows_per_sec                         | Total                     | 6553
+flow.spare                                    | Total                     | 9901
+flow.mgr.rows_maxlen                          | Total                     | 1
+flow.mgr.flows_checked                        | Total                     | 8
+flow.mgr.flows_notimeout                      | Total                     | 7
+flow.mgr.flows_timeout                        | Total                     | 1
+flow.mgr.flows_evicted                        | Total                     | 1
+memcap_pressure                               | Total                     | 5
+memcap_pressure_max                           | Total                     | 5
+flow.recycler.recycled                        | Total                     | 1
+flow.recycler.queue_max                       | Total                     | 1
+tcp.memuse                                    | Total                     | 606208
+tcp.reassembly_memuse                         | Total                     | 114688
+flow.memuse                                   | Total                     | 7234304
+------------------------------------------------------------------------------------
+Date: 4/8/2026 -- 14:30:51 (uptime: 0d, 00h 01m 57s)
+------------------------------------------------------------------------------------
+Counter                                       | TM Name                   | Value
+------------------------------------------------------------------------------------
+capture.kernel_packets                        | Total                     | 30
+capture.afpacket.polls                        | Total                     | 986
+capture.afpacket.poll_timeout                 | Total                     | 958
+capture.afpacket.poll_data                    | Total                     | 28
+decoder.pkts                                  | Total                     | 30
+decoder.bytes                                 | Total                     | 2612
+decoder.ipv4                                  | Total                     | 18
+decoder.ethernet                              | Total                     | 30
+decoder.arp                                   | Total                     | 12
+decoder.udp                                   | Total                     | 18
+decoder.avg_pkt_size                          | Total                     | 87
+decoder.max_pkt_size                          | Total                     | 212
+flow.total                                    | Total                     | 8
+flow.active                                   | Total                     | 7
+flow.udp                                      | Total                     | 8
+flow.wrk.spare_sync_avg                       | Total                     | 100
+flow.wrk.spare_sync                           | Total                     | 1
+app_layer.flow.ntp                            | Total                     | 7
+app_layer.tx.ntp                              | Total                     | 7
+app_layer.flow.failed_udp                     | Total                     | 1
+flow.end.state.new                            | Total                     | 1
+flow.mgr.full_hash_pass                       | Total                     | 8
+flow.mgr.rows_per_sec                         | Total                     | 6553
+flow.spare                                    | Total                     | 9901
+flow.mgr.rows_maxlen                          | Total                     | 1
+flow.mgr.flows_checked                        | Total                     | 8
+flow.mgr.flows_notimeout                      | Total                     | 7
+flow.mgr.flows_timeout                        | Total                     | 1
+flow.mgr.flows_evicted                        | Total                     | 1
+memcap_pressure                               | Total                     | 5
+memcap_pressure_max                           | Total                     | 5
+flow.recycler.recycled                        | Total                     | 1
+flow.recycler.queue_max                       | Total                     | 1
+tcp.memuse                                    | Total                     | 606208
+tcp.reassembly_memuse                         | Total                     | 114688
+flow.memuse                                   | Total                     | 7234304
+------------------------------------------------------------------------------------
+Date: 4/8/2026 -- 14:30:59 (uptime: 0d, 00h 02m 05s)
+------------------------------------------------------------------------------------
+Counter                                       | TM Name                   | Value
+------------------------------------------------------------------------------------
+capture.kernel_packets                        | Total                     | 36
+capture.afpacket.polls                        | Total                     | 1102
+capture.afpacket.poll_timeout                 | Total                     | 1069
+capture.afpacket.poll_data                    | Total                     | 33
+decoder.pkts                                  | Total                     | 36
+decoder.bytes                                 | Total                     | 2960
+decoder.ipv4                                  | Total                     | 20
+decoder.ethernet                              | Total                     | 36
+decoder.arp                                   | Total                     | 16
+decoder.udp                                   | Total                     | 20
+decoder.avg_pkt_size                          | Total                     | 82
+decoder.max_pkt_size                          | Total                     | 212
+flow.total                                    | Total                     | 9
+flow.active                                   | Total                     | 8
+flow.udp                                      | Total                     | 9
+flow.wrk.spare_sync_avg                       | Total                     | 100
+flow.wrk.spare_sync                           | Total                     | 1
+app_layer.flow.ntp                            | Total                     | 8
+app_layer.tx.ntp                              | Total                     | 8
+app_layer.flow.failed_udp                     | Total                     | 1
+flow.end.state.new                            | Total                     | 1
+flow.mgr.full_hash_pass                       | Total                     | 9
+flow.mgr.rows_per_sec                         | Total                     | 6553
+flow.spare                                    | Total                     | 9901
+flow.mgr.rows_maxlen                          | Total                     | 1
+flow.mgr.flows_checked                        | Total                     | 9
+flow.mgr.flows_notimeout                      | Total                     | 8
+flow.mgr.flows_timeout                        | Total                     | 1
+flow.mgr.flows_evicted                        | Total                     | 1
+memcap_pressure                               | Total                     | 5
+memcap_pressure_max                           | Total                     | 5
+flow.recycler.recycled                        | Total                     | 1
+flow.recycler.queue_max                       | Total                     | 1
+tcp.memuse                                    | Total                     | 606208
+tcp.reassembly_memuse                         | Total                     | 114688
+flow.memuse                                   | Total                     | 7234304
+------------------------------------------------------------------------------------
+Date: 4/8/2026 -- 14:31:03 (uptime: 0d, 00h 02m 09s)
+------------------------------------------------------------------------------------
+Counter                                       | TM Name                   | Value
+------------------------------------------------------------------------------------
+capture.kernel_packets                        | Total                     | 36
+capture.afpacket.polls                        | Total                     | 1150
+capture.afpacket.poll_timeout                 | Total                     | 1116
+capture.afpacket.poll_data                    | Total                     | 33
+decoder.pkts                                  | Total                     | 36
+decoder.bytes                                 | Total                     | 2960
+decoder.ipv4                                  | Total                     | 20
+decoder.ethernet                              | Total                     | 36
+decoder.arp                                   | Total                     | 16
+decoder.udp                                   | Total                     | 20
+decoder.avg_pkt_size                          | Total                     | 82
+decoder.max_pkt_size                          | Total                     | 212
+flow.total                                    | Total                     | 9
+flow.udp                                      | Total                     | 9
+flow.wrk.spare_sync_avg                       | Total                     | 100
+flow.wrk.spare_sync                           | Total                     | 1
+app_layer.flow.ntp                            | Total                     | 8
+app_layer.tx.ntp                              | Total                     | 8
+app_layer.flow.failed_udp                     | Total                     | 1
+flow.end.state.new                            | Total                     | 1
+flow.end.state.established                    | Total                     | 8
+flow.mgr.full_hash_pass                       | Total                     | 9
+flow.mgr.rows_per_sec                         | Total                     | 6553
+flow.spare                                    | Total                     | 9901
+flow.mgr.rows_maxlen                          | Total                     | 1
+flow.mgr.flows_checked                        | Total                     | 10
+flow.mgr.flows_notimeout                      | Total                     | 9
+flow.mgr.flows_timeout                        | Total                     | 1
+flow.mgr.flows_evicted                        | Total                     | 1
+memcap_pressure                               | Total                     | 5
+memcap_pressure_max                           | Total                     | 5
+flow.recycler.recycled                        | Total                     | 9
+flow.recycler.queue_max                       | Total                     | 8
+tcp.memuse                                    | Total                     | 606208
+tcp.reassembly_memuse                         | Total                     | 114688
+flow.memuse                                   | Total                     | 7234304

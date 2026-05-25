@@ -1,0 +1,16 @@
+04/04/2026-07:17:03.412501  [**] [1:2200075:2] SURICATA UDPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {UDP} 172.31.160.73:42923 -> 185.125.190.57:123
+04/04/2026-07:09:36.856024  [**] [1:2200075:2] SURICATA UDPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {UDP} 172.31.160.73:60824 -> 185.125.190.57:123
+04/04/2026-07:11:35.938246  [**] [1:2200075:2] SURICATA UDPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {UDP} 172.31.160.73:54269 -> 185.125.190.57:123
+04/04/2026-07:13:35.015519  [**] [1:2200075:2] SURICATA UDPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {UDP} 172.31.160.73:37857 -> 185.125.190.57:123
+04/04/2026-07:16:33.638682  [**] [1:2200075:2] SURICATA UDPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {UDP} 172.31.160.73:47598 -> 185.125.190.57:123
+04/04/2026-07:10:36.401130  [**] [1:2200075:2] SURICATA UDPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {UDP} 172.31.160.73:52529 -> 185.125.190.57:123
+04/04/2026-07:11:06.162419  [**] [1:2200075:2] SURICATA UDPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {UDP} 172.31.160.73:60360 -> 185.125.190.57:123
+04/04/2026-07:16:03.865106  [**] [1:2200075:2] SURICATA UDPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {UDP} 172.31.160.73:50697 -> 185.125.190.57:123
+04/04/2026-07:13:05.242885  [**] [1:2200075:2] SURICATA UDPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {UDP} 172.31.160.73:53350 -> 185.125.190.57:123
+04/04/2026-07:10:06.624173  [**] [1:2200075:2] SURICATA UDPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {UDP} 172.31.160.73:55354 -> 185.125.190.57:123
+04/04/2026-07:14:34.559585  [**] [1:2200075:2] SURICATA UDPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {UDP} 172.31.160.73:42628 -> 185.125.190.57:123
+04/04/2026-07:15:04.330556  [**] [1:2200075:2] SURICATA UDPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {UDP} 172.31.160.73:50652 -> 185.125.190.57:123
+04/04/2026-07:12:05.707229  [**] [1:2200075:2] SURICATA UDPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {UDP} 172.31.160.73:59774 -> 185.125.190.57:123
+04/04/2026-07:12:35.471670  [**] [1:2200075:2] SURICATA UDPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {UDP} 172.31.160.73:43403 -> 185.125.190.57:123
+04/04/2026-07:14:04.792376  [**] [1:2200075:2] SURICATA UDPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {UDP} 172.31.160.73:49366 -> 185.125.190.57:123
+04/04/2026-07:15:34.096786  [**] [1:2200075:2] SURICATA UDPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {UDP} 172.31.160.73:40883 -> 185.125.190.57:123
