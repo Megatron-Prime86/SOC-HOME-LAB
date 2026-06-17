@@ -1,114 +1,151 @@
-🛡️ SOC Home Lab — Blue Team Detection Environment
-A fully operational Security Operations Center (SOC) home lab built on WSL 2 (Ubuntu), simulating Tier 1 analyst workflows including log ingestion, network traffic analysis, intrusion detection, automated response, and AI-assisted alert triage.
+🛡️ SOC Home Lab
+Blue Team Detection & Response Environment
+A fully functional Security Operations Center (SOC) home lab built on WSL 2 (Ubuntu) to simulate real-world Tier 1 analyst workflows.
+This project demonstrates hands-on experience in log ingestion, network monitoring, intrusion detection, automated response, and AI-assisted alert triage, using industry-standard tools.
 
-🏗️ Lab Architecture
-┌─────────────────────────────────────────────────────────┐
-│                    SOC HOME LAB                         │
-│                  WSL 2 — Ubuntu                         │
-│                                                         │
-│  ┌─────────────┐     ┌─────────────┐                   │
-│  │   Suricata  │     │    Zeek     │  ← Network Layer  │
-│  │    (IDS)    │     │  (Traffic   │                   │
-│  └──────┬──────┘     │  Analysis)  │                   │
-│         │            └──────┬──────┘                   │
-│         ▼                   ▼                          │
-│  ┌─────────────────────────────────┐                   │
-│  │         Rsyslog + Filebeat      │  ← Log Shipping   │
-│  └──────────────┬──────────────────┘                   │
-│                 ▼                                       │
-│  ┌─────────────────────────────────┐                   │
-│  │     Elasticsearch + Kibana      │  ← SIEM Layer     │
-│  └──────────────┬──────────────────┘                   │
-│                 ▼                                       │
-│  ┌─────────────────────────────────┐                   │
-│  │   AI Triage Layer (Python +     │  ← Analysis Layer │
-│  │   Anthropic Claude API)         │                   │
-│  │   → MITRE ATT&CK Mapping        │                   │
-│  └─────────────────────────────────┘                   │
-│                                                         │
-│  ┌─────────────┐                                        │
-│  │  Fail2ban   │  ← Automated Response                 │
-│  └─────────────┘                                        │
-└─────────────────────────────────────────────────────────┘
+🏗️ Architecture
+Plain Text┌─────────────────────────────────────────────────────────┐│                    SOC HOME LAB                         ││                  WSL 2 — Ubuntu                         ││                                                         ││  ┌─────────────┐     ┌─────────────┐                   ││  │   Suricata  │     │    Zeek     │  ← Network Layer  ││  │    (IDS)    │     │  (Traffic   │                   ││  └──────┬──────┘     │  Analysis)  │                   ││         │            └──────┬──────┘                   ││         ▼                   ▼                          ││  ┌─────────────────────────────────┐                   ││  │         Rsyslog + Filebeat      │  ← Log Shipping   ││  └──────────────┬──────────────────┘                   ││                 ▼                                     ││  ┌─────────────────────────────────┐                   ││  │     Elasticsearch + Kibana      │  ← SIEM Layer     ││  └──────────────┬──────────────────┘                   ││                 ▼                                     ││  ┌─────────────────────────────────┐                   ││  │ AI Triage (Python + Claude API) │  ← Analysis       ││  │ → MITRE ATT&CK Mapping          │                   ││  └─────────────────────────────────┘                   ││                                                         ││  ┌─────────────┐                                        ││  │  Fail2ban   │  ← Automated Response                  ││  └─────────────┘                                        │└─────────────────────────────────────────────────────────┘Show more lines
 
-🧰 Stack Overview
-ComponentRoleCategoryElasticsearchLog storage and indexingSIEMKibanaVisualization and dashboardsSIEMFilebeatLog shipping agentLog CollectionRsyslogSystem log aggregationLog CollectionSuricataNetwork intrusion detection (IDS)DetectionZeekNetwork traffic analysis and metadataDetectionFail2banAutomated IP blocking on brute-forceResponsePython + Claude APIAI-assisted alert triageAnalysis
+🧰 Tech Stack
 
-🔍 Key Capabilities
-Log Ingestion & Correlation
-
-Filebeat ships system logs and Suricata EVE JSON logs into Elasticsearch
-Kibana Data Views configured for real-time log querying
-Rsyslog aggregates logs before forwarding
-
-Network Intrusion Detection (Suricata)
-
-Monitors live network traffic for malicious patterns
-Generates structured EVE JSON alerts into ELK stack
-Covers port scans, brute-force attempts, and malicious signatures
-
-Network Traffic Analysis (Zeek)
-
-Generates connection logs, DNS logs, HTTP logs, and protocol metadata
-Provides behavioral context beyond signature-based detection
-
-Automated Response (Fail2ban)
-
-Monitors auth.log for repeated failed SSH attempts
-Auto-blocks offending IPs via firewall rules
-Maps to MITRE ATT&CK T1110 — Brute Force
-
-AI-Assisted Triage Layer
-
-Python script sends log events to the Anthropic Claude API
-Claude classifies events by severity and maps to MITRE ATT&CK techniques
-Simulates analyst decision-support tooling in a real SOC environment
+SIEM: Elasticsearch, Kibana
+Log Collection: Filebeat, Rsyslog
+Detection: Suricata (IDS), Zeek (Network Analysis)
+Response: Fail2ban
+Analysis: Python + Anthropic Claude API
 
 
-🗂️ Repository Structure
-soc-home-lab/
-├── README.md
-├── logs/           # Sample log files for analysis exercises
-├── pcaps/          # Packet captures for Wireshark/Zeek analysis
-├── scripts/
-│   └── ai_triage.py    # AI-assisted log triage using Claude API
-├── rules/          # Custom Suricata detection rules
-├── reports/        # Incident reports and findings documentation
-└── projects/
-    └── project1-log-analysis/
+🔍 Features
+📥 Log Ingestion & Correlation
+
+Centralized log pipeline using Rsyslog + Filebeat
+Ingests:
+
+System logs (auth.log)
+Suricata EVE JSON logs
+
+
+Real-time analysis in Kibana dashboards
+
+
+🚨 Intrusion Detection — Suricata
+
+Signature-based detection engine
+Detects:
+
+Port scanning
+Brute-force attempts
+Known malicious traffic
+
+
+Outputs structured logs for SIEM ingestion
+
+
+🌐 Network Traffic Analysis — Zeek
+
+Behavioral and protocol-level visibility
+Generates:
+
+conn.log (connections)
+dns.log (DNS queries)
+http.log (web traffic)
+
+
+Complements IDS with context-rich telemetry
+
+
+🔒 Automated Response — Fail2ban
+
+Monitors authentication logs
+Detects repeated SSH login failures
+Automatically blocks attacker IPs
+Mapped to:
+
+MITRE ATT&CK T1110 — Brute Force
+
+
+
+
+🤖 AI-Assisted Alert Triage
+
+Python-based integration with Claude API
+Automates:
+
+Alert severity classification
+MITRE ATT&CK mapping
+
+
+Simulates SOC decision-support tooling
+
+
+🗂️ Project Structure
+Shellsoc-home-lab/├── README.md├── logs/                 # Sample logs for analysis├── pcaps/                # Packet captures for Zeek/Wireshark├── scripts/│   └── ai_triage.py      # AI triage script├── rules/                # Custom Suricata rules├── reports/              # Incident reports└── projects/    └── project1-log-analysis/Show more lines
 
 📁 Projects
-Project 1 — Windows & Linux Log Analysis
+🧪 Project 1 — Log Analysis (Windows & Linux)
 Status: In Progress
-Simulated SOC investigation analyzing authentication logs for:
+SOC investigation focused on authentication-based attacks:
 
 T1078 — Valid Accounts
 T1110 — Brute Force
 T1136 — Create Account
 
+Scope:
+
+Log analysis & correlation
+Detection of suspicious login behavior
+Incident documentation
+
 
 🗺️ MITRE ATT&CK Coverage
-TechniqueIDDetection SourceBrute ForceT1110auth.log → Fail2ban + SuricataValid AccountsT1078auth.log → Filebeat → KibanaCreate AccountT1136auth.log → Log AnalysisNetwork Service ScanningT1046Suricata + Zeek
-
-🧪 Lab Users
-UserRolesoc-analystPrimary analyst — log review, alert triagelab-attackerSimulated threat actor for attack scenariossoc-adminLab administration and tool configuration
-
-📜 Certifications In Progress
-
-Google Cybersecurity Professional Certificate — Coursera
-
-✅ Course 1: Foundations of Cybersecurity
-✅ Course 2: Play It Safe — Manage Security Risks
-✅ Course 3: Connect and Protect — Networks and Network Security
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+TechniqueIDDetection MethodBrute ForceT1110auth.log + Fail2ban + SuricataValid AccountsT1078Filebeat → Elasticsearch → KibanaCreate AccountT1136Log analysisNetwork Service ScanningT1046Suricata + Zeek
+
+👥 Lab Roles
+
+soc-analyst → Log monitoring, investigation, triage
+lab-attacker → Simulated threat actor
+soc-admin → Tool configuration & tuning
 
 
 🔗 Related Projects
 
-PhishTrace-Intelligence — Phishing threat intelligence web app
+PhishTrace-Intelligence — Phishing threat intelligence platform
 
 
-👤 About
-B.Tech Computer Science student specializing in defensive security and Blue Team operations.
-Open to: 3-month SOC Analyst / Cybersecurity Analyst internships — Bangalore on-site or Remote
+⭐ Why This Project Stands Out
+
+End-to-end SOC pipeline (Detection → Analysis → Response)
+Uses real enterprise security tools
+Demonstrates hands-on blue team skills
+Integrates AI into SOC workflows
+Practical MITRE ATT&CK mapping
